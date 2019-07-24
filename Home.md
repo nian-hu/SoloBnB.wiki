@@ -1,4 +1,4 @@
 Welcome to the SoloBnB wiki!
 # SoloBnB Design Documents
-* MVP List
+* [MVP List](https://github.com/nian-hu/SoloBnB/wiki/MVP-List)
 * Schema
