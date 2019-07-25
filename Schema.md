@@ -40,6 +40,17 @@
 | id          | integer   | not null, primary key |
 | name        | integer   |              not null |
 
+## Rentals
+| column name | data type |               details |
+|-------------|-----------|----------------------:|
+| id          | integer   | not null, primary key |
+| host_id     | integer   |     not null, indexed |
+| listing_id  | integer   |     not null, indexed |
+| guest_id    | integer   |               indexed |
+* index on host_id, foreign key referencing user
+* index on listing_id, foreign key referencing listing
+* index on guest_id, foreign key referencing user
+
 ## Bookings
 | column name | data type |               details |
 |-------------|-----------|----------------------:|
