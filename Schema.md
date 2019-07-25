@@ -11,17 +11,14 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-## Rentals
+## Bookings
 | column name | data type |               details |
 |-------------|-----------|----------------------:|
 | id          | integer   | not null, primary key |
-| host_id     | integer   |     not null, indexed |
 | listing_id  | integer   |     not null, indexed |
 | guest_id    | integer   |     not null, indexed |
 | check_in    | date      |              not null |
 | check_out   | date      |              not null |
-
-* index on host_id, foreign key referencing user
 * index on listing_id, foreign key referencing listing
 * index on guest_id, foreign key referencing user
 
@@ -53,17 +50,6 @@
 |-------------|-----------|----------------------:|
 | id          | integer   | not null, primary key |
 | name        | integer   |              not null |
-
-## Bookings
-| column name | data type |               details |
-|-------------|-----------|----------------------:|
-| id          | integer   | not null, primary key |
-| listing_id  | integer   |     not null, indexed |
-| guest_id    | integer   |     not null, indexed |
-| check_in    | date      |              not null |
-| check_out   | date      |              not null |
-* index on listing_id, foreign key referencing listing
-* index on guest_id, foreign key referencing user
 
 ## Reviews
 | column name | data type |               details |
