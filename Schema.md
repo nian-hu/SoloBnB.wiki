@@ -31,8 +31,8 @@
 | description | text      |                  not null |
 | address     | string    | not null, indexed, unique |
 | city        | string    |         not null, indexed |
-| long        | float     |                  not null |
 | lat         | float     |                  not null |
+| long        | float     |                  not null |
 | price       | float     |                  not null |
 | location    | string    |                  not null |
 * index on host_id, foreign key referencing user
