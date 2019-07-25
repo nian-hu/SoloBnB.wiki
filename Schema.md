@@ -30,12 +30,14 @@
 | title       | string    |                  not null |
 | description | text      |                  not null |
 | address     | string    | not null, indexed, unique |
-| city        | string    |                  not null |
+| city        | string    |         not null, indexed |
 | long        | float     |                  not null |
 | lat         | float     |                  not null |
 | price       | float     |                  not null |
 | location    | string    |                  not null |
 * index on host_id, foreign key referencing user
+* index on address, unique: true
+* index on city
 
 ## Listing Amenities
 | column name | data type |               details |
