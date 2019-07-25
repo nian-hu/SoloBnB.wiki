@@ -30,6 +30,7 @@
 | title       | string    |                  not null |
 | description | text      |                  not null |
 | address     | string    | not null, indexed, unique |
+| city        | string    |                  not null |
 | long        | float     |                  not null |
 | lat         | float     |                  not null |
 | price       | float     |                  not null |
