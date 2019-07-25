@@ -8,7 +8,7 @@
 * Listings have photos, descriptions, guest reviews, calendar availability, and map location.
 * All users are able to view listings.
 ### 4. Amenities (1 day)
-* Every listing has amenities.
+* Every listing has amenities such as air conditioning and Wifi.
 * Hosts use a form to indicate what amenities their listing has.
 ### 5. Bookings (2 days)
 * Signed in users can book listings by availability.
