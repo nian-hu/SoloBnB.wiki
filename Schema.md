@@ -34,7 +34,6 @@
 | lat         | float     |                  not null |
 | long        | float     |                  not null |
 | price       | float     |                  not null |
-| location    | string    |                  not null |
 * index on host_id, foreign key referencing user
 * index on address, unique: true
 * index on city
