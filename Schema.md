@@ -17,7 +17,10 @@
 | id          | integer   | not null, primary key |
 | host_id     | integer   |     not null, indexed |
 | listing_id  | integer   |     not null, indexed |
-| guest_id    | integer   |               indexed |
+| guest_id    | integer   |     not null, indexed |
+| check_in    | date      |              not null |
+| check_out   | date      |              not null |
+
 * index on host_id, foreign key referencing user
 * index on listing_id, foreign key referencing listing
 * index on guest_id, foreign key referencing user
