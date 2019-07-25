@@ -5,7 +5,6 @@
 | id              | integer   |     not null, primary key |
 | username        | string    | not null, indexed, unique |
 | email           | string    | not null, indexed, unique |
-| bio             | text      |                           |
 | password_digest | string    |                  not null |
 | session_token   | string    | not null, indexed, unique |
 * index on username, unique: true
@@ -26,6 +25,21 @@
 | location_info    | text    |                  not null |
 | amenities   | array     |                  not null |
 * index on host_id, foreign key referencing user
+
+## Listing Amenities
+| column name | data type |               details |
+|-------------|-----------|----------------------:|
+| id          | integer   | not null, primary key |
+| listing_id  | integer   |     not null, indexed |
+| amenity_id  | integer   |     not null, indexed |
+* index on listing_id, foreign key referencing listing
+* index on amenity_id, foreign key referencing amenity
+
+## Amenities
+| column name | data type |               details |
+|-------------|-----------|----------------------:|
+| id          | integer   | not null, primary key |
+| name        | integer   |              not null |
 
 ## Bookings
 | column name | data type |               details |
