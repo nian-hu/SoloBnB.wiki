@@ -23,7 +23,6 @@
 | lat         | float     |                  not null |
 | location    | string    |                  not null |
 | location_info    | text    |                  not null |
-| amenities   | array     |                  not null |
 * index on host_id, foreign key referencing user
 
 ## Listing Amenities
