@@ -4,27 +4,33 @@
     users: {
       1: {
         id: 1,
-        username: "wanderlust_gal"
+        fname: 'Nian',
+        lname: 'Hu'
       }, 
       2: {
         id: 2,
-        username: "mr_worldwide"
+        fname: 'Rebecca',
+        lname: 'Weng'
       },
       3: {
         id: 3,
-        username: "gap_year_kid"
+        fname: 'Grant',
+        lname: 'Tyler'
       },
       4: {
         id: 4,
-        username: "eat_pray_love"
+        fname: 'Claire',
+        lname: 'Dee'
       },
       5: {
         id: 5,
-        username: "la_dolce_vita"
+        username: 'Isabella',
+        lname: 'Falla'
       },
       6: {
         id: 6,
-        username: "bk_hipster"
+        fname: 'Ashlyn',
+        lname: 'Drake'
       }
     },
     bookings: {
