@@ -4,3 +4,4 @@ Welcome to the SoloBnB wiki!
 * [Schema](https://github.com/nian-hu/SoloBnB/wiki/Schema)
 * [Sample State](https://github.com/nian-hu/SoloBnB/wiki/Sample-State)
 * [Backend Routes](https://github.com/nian-hu/SoloBnB/wiki/Backend-Routes)
+[Frontend Routes](https://github.com/nian-hu/SoloBnB/wiki/Frontend-Routes)
