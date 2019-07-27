@@ -18,11 +18,11 @@
 ### 6. Search (8/5 - 8/6)
 * All users can search for listings with Google Maps.
 * All users can filter listings by location and availability.
-### 6. Review (8/7 - 8/8)
+### 7. Review (8/7 - 8/8)
 * Signed in users can post reviews for listings they have booked.
 * Signed in users can also rate listings out of five stars.
 * Signed in users can delete reviews that they have written.
 * Signed in users may not post reviews for listings they have not booked.
 * All users can see a listing's reviews.
 * Hosts cannot review their own listings.
-### 7. Production README (8/9)
+### 8. Production README (8/9)
