@@ -12,14 +12,11 @@ The following routes, defined in ```App```, will render components between ```Na
 
 * ```/```
    * ```Splash```
-* ```/login```
-   * ```SessionForm```
 * ```/listings```
+   * ```Search```
    * ```ListingsIndex```
      * ```ListingIndexItem```
      * ```Map```
-* ```/listings/new```
-   * ```CreateListingForm```
 * ```/listings/:listingId```
    * ```ListingShow```
       * ```ListingPhotos```
@@ -31,4 +28,8 @@ The following routes, defined in ```App```, will render components between ```Na
       * ```CreateBookingForm```
       * ```ListingAvailability```
       * ```ReviewIndex```
-         * ```CreateReviewForm```
+* ```/users/:userId```
+   * ```BookingsIndex```
+      * ```BookingsItem```
+        * ```CreateReviewForm```
+        * ```EditReviewForm```
