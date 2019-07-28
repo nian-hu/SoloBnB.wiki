@@ -8,6 +8,7 @@
 | email           | string    | not null, indexed, unique |
 | password_digest | string    |                  not null |
 | session_token   | string    | not null, indexed, unique |
+| timestamps      |           |                           |
 * index on email, unique: true
 * index on session_token, unique: true
 
@@ -19,6 +20,7 @@
 | guest_id    | integer   |     not null, indexed |
 | check_in    | date      |              not null |
 | check_out   | date      |              not null |
+| timestamps      |           |                           |
 * index on listing_id, foreign key referencing listing
 * index on guest_id, foreign key referencing user
 
@@ -34,6 +36,7 @@
 | lat         | float     |                  not null |
 | long        | float     |                  not null |
 | price       | float     |                  not null |
+| timestamps      |           |                           |
 * index on host_id, foreign key referencing user
 * index on address, unique: true
 * index on city
@@ -44,6 +47,7 @@
 | id          | integer   | not null, primary key |
 | listing_id  | integer   |     not null, indexed |
 | amenity_id  | integer   |     not null, indexed |
+| timestamps      |           |                           |
 * index on listing_id, foreign key referencing listing
 * index on amenity_id, foreign key referencing amenity
 
@@ -52,6 +56,7 @@
 |-------------|-----------|----------------------:|
 | id          | integer   | not null, primary key |
 | name        | integer   |              not null |
+| timestamps      |           |                           |
 
 ## Reviews
 | column name | data type |               details |
@@ -60,6 +65,12 @@
 | listing_id  | integer   |     not null, indexed |
 | author_id   | integer   |     not null, indexed |
 | body        | text      |              not null |
-| rating      | integer   |              not null |
+| accuracy    | integer   |              not null |
+| communication    | integer   |              not null |
+| cleanliness    | integer   |              not null |
+| location    | integer   |              not null |
+| check-in    | integer   |              not null |
+| value    | integer   |              not null |
+| timestamps      |           |                           |
 * index on listing_id, foreign key referencing listing
 * index on author_id, foreign key referencing user
