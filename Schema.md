@@ -69,7 +69,7 @@
 | communication    | integer   |              not null |
 | cleanliness    | integer   |              not null |
 | location    | integer   |              not null |
-| check-in    | integer   |              not null |
+| check_in    | integer   |              not null |
 | value    | integer   |              not null |
 | timestamps      |           |                           |
 * index on listing_id, foreign key referencing listing
