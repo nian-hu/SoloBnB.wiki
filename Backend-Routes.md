@@ -3,7 +3,6 @@
 * ```GET / StaticPagesController#root```
 ## API Endpoints
 ### Users
-* ```GET/api/users/:id``` - User profile
 * ```POST/api/users``` - Sign up
 ### Session
 * ```POST/api/session``` - Log in
@@ -11,9 +10,6 @@
 ### Listings
 * ```GET/api/listings``` - All listings
 * ```GET/api/listings/:id``` - Show specific listing
-* ```POST/api/listings``` - Create new listing
-* ```PATCH/api/listings/:id``` - Edit listing
-* ```DELETE/api/listings/:id``` - Delete listing
 ### Bookings
 * ```GET/api/bookings``` - All bookings (filtered by current user or listing ID)
 * ```POST/api/listings/:id/bookings``` - Create new booking for specific listing
