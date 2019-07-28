@@ -7,10 +7,8 @@
 ### 3. Listings (7/31 - 8/1)
 * Listings have photos, descriptions, guest reviews, calendar availability, and map location.
 * All users are able to view listings.
-* Signed in users are able to create listings via a form.
 ### 4. Amenities (8/2)
 * Every listing has amenities such as air conditioning and Wifi.
-* Hosts check off amenities when they create a listing.
 ### 5. Bookings (8/3 - 8/4)
 * Signed in users can book listings by availability.
 * Signed in users can also see their current bookings.
