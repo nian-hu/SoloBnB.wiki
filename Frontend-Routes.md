@@ -28,7 +28,7 @@ The following routes, defined in ```App```, will render components between ```Na
       * ```CreateBookingForm```
       * ```ListingAvailability```
       * ```ReviewIndex```
-* ```/users/:userId```
+* ```/myAccount```
    * ```BookingsIndex```
       * ```BookingsItem```
         * ```CreateReviewForm```
