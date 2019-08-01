@@ -55,7 +55,7 @@
 | column name | data type |               details |
 |-------------|-----------|----------------------:|
 | id          | integer   | not null, primary key |
-| name        | integer   |              not null |
+| name        | string   |              not null |
 | timestamps      |           |                           |
 
 ## Reviews
