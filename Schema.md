@@ -18,8 +18,8 @@
 | id          | integer   | not null, primary key |
 | listing_id  | integer   |     not null, indexed |
 | guest_id    | integer   |     not null, indexed |
-| check_in    | date      |              not null |
-| check_out   | date      |              not null |
+| start_date    | date      |              not null |
+| end_date   | date      |              not null |
 | timestamps      |           |                           |
 * index on listing_id, foreign key referencing listing
 * index on guest_id, foreign key referencing user
